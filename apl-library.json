@@ -1,0 +1,20 @@
+{
+  "name": "pycognito",
+  "package": "pycognito",
+  "version": "1.0.0",
+  "title": "مكتبة pycognito — مكتبة pycognito للغة APL للغة APL",
+  "description": "مكتبة pycognito للغة APL. كلمات عربية للغة APL تلف حزمة pycognito.",
+  "entry": "pycognito_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pycognito"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pycognito"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pycognito"
+}
