@@ -3,7 +3,7 @@
  "package": "pycognito",
  "version": "1.0.0",
  "title": "مكتبة pycognito للغة APL",
- "description": "مكتبة pycognito للغة APL. كلمات عربية للغة APL تلف حزمة pycognito.",
+ "description": "تسجيل دخول المستخدمين عبر Cognito بأسماء عربية: SRP والتحديات والرموز.",
  "entry": "pycognito_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
